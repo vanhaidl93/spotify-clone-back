@@ -1,0 +1,13 @@
+services:
+  database:
+    container_name: postgres-spotify
+    image: postgres:17
+    ports:
+      - '5432:5432'
+    environment:
+      - 'POSTGRES_DB=spotify'
+      - 'POSTGRES_USER=root'
+      - 'POSTGRES_PASSWORD=root'
+    volumes:
+      - './volumes/postgres:/var/lib/postgresql/data'
+
